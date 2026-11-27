@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class Main {
+public class no_33_CheckNumberZeroPositiveNegetive {
   public static void main(String[] args){
 
     int number= -10;
