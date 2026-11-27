@@ -1,0 +1,22 @@
+import java.util.*;
+
+public class no_35_LoginValidation{
+  public static void main(String[] args){
+
+    String username = "admin";
+    String password = "12345";
+    
+    if(username.equals("admin")){
+      if(password.equals("12345"))
+      {
+        System.out.println("Login Successfull");
+      }
+      else{
+        System.out.println("Invalid Password");
+      }
+    }
+    else {
+      System.out.println("Invalid Username");
+    }   
+  }
+}
