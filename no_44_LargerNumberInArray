@@ -1,0 +1,14 @@
+public class no_44_LargerNumberInArray{
+ public static void main(String[] args){  
+    int [] number= {10, 20, 30, 40, 50};
+    int largerNo=number[0];
+    for(int i=0; i<number.length; i++)
+    {
+      if(largerNo<number[i])
+      {
+        largerNo=number[i];
+      }
+    }
+    System.out.println("Larger number in Given array is=" + largerNo);
+  }
+}
