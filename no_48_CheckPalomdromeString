@@ -1,0 +1,18 @@
+public class no_48_CheckPalomdromeString{
+public static void main(String[] args){  
+    String name = "MADAM";
+    String reversename="";
+    
+    for(int i=name.length()-1; i>=0; i--)
+    {
+      reversename += name.charAt(i);
+    }
+    
+    if (name.equals(reversename)) {
+      System.out.println("Given string is Palindrome");
+    }
+    else {
+      System.out.println("Given string is not Palindrome");
+    }
+  }
+}
