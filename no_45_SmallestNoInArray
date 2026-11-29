@@ -1,0 +1,14 @@
+public class no_45_SmallestNoInArray{
+  public static void main(String[] args){  
+    int[] number = {45, 12, 78, 5, 30};
+    int smallerNo=number[0];
+    for(int i=0; i<number.length; i++)
+    {
+      if(smallerNo>number[i])
+      {
+        smallerNo=number[i];
+      }
+    }
+    System.out.println("smaller number in Given array is=" + smallerNo);
+  }
+}
