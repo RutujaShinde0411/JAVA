@@ -1,0 +1,14 @@
+public class no_46_StringMethods{
+  public static void main(String[] args){  
+    String name = "java programming";
+    
+    System.out.println("Original String="+name);
+    System.out.println("String Length="+name.length());
+    System.out.println("Convert String in UpperCase="+name.toUpperCase());
+    System.out.println("Convert String in LowerCase="+name.toLowerCase());
+    System.out.println("Charact at index 6 is="+name.charAt(6));
+    System.out.println("it contains a java word="+name.contains("java"));
+    
+    
+  }
+ }
