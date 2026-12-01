@@ -5,7 +5,7 @@ public class no_54_CreateStudentClass{
   
   public static void main(String[] args)
   {
-    Student s1= new Student();
+    no_54_CreateStudentClass s1= new no_54_CreateStudentClass;
     s1.id=101;
     s1.name="Rutuja";
     s1.marks=85.5;
