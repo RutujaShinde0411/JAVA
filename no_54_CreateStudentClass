@@ -1,0 +1,17 @@
+public class no_54_CreateStudentClass{
+  int id;
+  String name;
+  double marks;
+  
+  public static void main(String[] args)
+  {
+    Student s1= new Student();
+    s1.id=101;
+    s1.name="Rutuja";
+    s1.marks=85.5;
+    
+    System.out.println("Student ID:"+ s1.id);
+    System.out.println("Student Name:"+s1.name);
+    System.out.println("Student Marks:"+s1.marks);
+  }
+}
