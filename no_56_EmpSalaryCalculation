@@ -1,0 +1,32 @@
+public class Employee {
+  int id;
+  String name;
+  double salary;
+  
+  double calculateAnnualSalary(){
+    return salary*12;
+  }
+  
+  public static void main(String[] args)
+  {
+    Employee e1= new Employee();
+    Employee e2= new Employee();
+    
+    e1.id=101;
+    e1.name="Rahul";
+    e1.salary=20000;
+    
+    e2.id=102;
+    e2.name="Rutuja";
+    e2.salary=25000;
+    
+    double emp1Anuual= e1.calculateAnnualSalary();
+    System.out.println("Name:"+e1.name);
+    System.out.println("Emp 1 salary:"+ emp1Anuual);
+ 
+    double emp2Anuual= e2.calculateAnnualSalary();
+    System.out.println("Name:"+e2.name);
+    System.out.println("Emp 2 salary:"+ emp2Anuual);
+ 
+  }
+ }
