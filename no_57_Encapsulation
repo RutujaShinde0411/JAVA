@@ -1,0 +1,19 @@
+public class Employee {
+    private double salary;
+
+    public void setSalary(double salary) {
+        this.salary = salary;
+    }
+
+    public double getSalary() {
+        return salary;
+    }
+
+    public static void main(String[] args) {
+        Employee e1 = new Employee();
+
+        e1.setSalary(30000);
+
+        System.out.println("Employee Salary: " + e1.getSalary());
+    }
+}
