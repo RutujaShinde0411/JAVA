@@ -11,5 +11,6 @@ public class no_33_CheckNumberZeroPositiveNegetive {
       System.out.println("Positive");
     else
       System.out.println("Negative");
+
   }
 }
